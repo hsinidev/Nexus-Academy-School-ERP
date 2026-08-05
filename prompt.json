@@ -1,0 +1,143 @@
+{
+  "project_metadata": {
+    "project_name": "Nexus Academy: Enterprise Multi-Tenant Educational ERP",
+    "codename": "Project-Nexus-Prime",
+    "domain": "nexus-academy.io",
+    "target_sla": "99.99% Uptime (High Availability)",
+    "compliance_standards": ["GDPR", "ISO/IEC 27001", "FERPA", "Moroccan CNDP (Data Protection)"]
+  },
+  "technology_stack": {
+    "backend_framework": {
+      "core": "Laravel 12 (PHP 8.4 - Strict Types Mode) utilizing Modular Monolith Architecture Pattern",
+      "realtime_broadcasting": "Laravel Reverb (WebSocket server) clustered with horizontal scaling via Redis Pub/Sub",
+      "asynchronous_execution": "Laravel Horizon for robust queue monitoring and management"
+    },
+    "databases_and_storage": {
+      "primary_relational": "PostgreSQL 17 with Citus extension for distributed table partitioning & dynamic tenant connection pooling via PgBouncer",
+      "cache_and_session_store": "Redis Enterprise Cluster (Active-Active replication across multi-availability zones)",
+      "global_federated_search": "Meilisearch Cluster for sub-10ms instant typo-tolerant searches across all student directories",
+      "unstructured_object_storage": "AWS S3 / MinIO (On-Premises High Performance Private Object Storage) with AES-256 server-side encryption and presigned secure URLs"
+    },
+    "messaging_and_events": {
+      "distributed_event_bus": "Apache Kafka (or RabbitMQ) for massive-scale asynchronous event-driven communications, such as RFID badge pings and third-party syncing",
+      "dead_letter_queue": "Dedicated DLQ worker strategies with exponential backoff and automated alerting for failed outbound notifications"
+    },
+    "frontend_architecture": {
+      "engine": "TailwindCSS v4 (Engineered for utility-first optimization), Alpine.js, Livewire v3 (Direct Alpine-to-Livewire morph state mapping)",
+      "components": "Tailwind UI / custom high-performance Blade Components optimized for accessibility (WCAG 2.1 AA compliant)",
+      "reporting": "Chart.js / D3.js wrapped in custom reactive components for real-time visualization dashboards"
+    },
+    "observability_and_devops": {
+      "infrastructure": "Kubernetes (EKS/GKE) Orchestration with Helm-managed deployments",
+      "monitoring": "Prometheus & Grafana for infrastructure metrics, OpenTelemetry for distributed APM tracing",
+      "logging": "ELK Stack (Elasticsearch, Logstash, Kibana) with structured JSON logs formatted to ECS standards"
+    }
+  },
+  "architecture_blueprints": {
+    "tenancy_strategy": {
+      "isolation_model": "Database-per-tenant physical isolation (Spatie Multi-Tenancy Custom Driver integrated with Dynamic Migration Runners)",
+      "tenant_onboarding": "Asynchronous automated provisioning pipeline via Kubernetes Jobs (Database creation, schema migration, seed executions, SSL cert generation via Let's Encrypt Wildcard)",
+      "connection_pooling": "PgBouncer configured in Transaction Pooling mode to sustain up to 50,000 parallel persistent connections"
+    },
+    "routing_and_dns": {
+      "traffic_management": "Cloudflare Enterprise Edge with wildcard DNS parsing and DDoS mitigation protection profiles",
+      "ingress_controller": "NGINX Ingress Controller acting as a reverse proxy, dynamically parsing Subdomains to tenant databases via Redis cache lookups (sub-millisecond latency caching)"
+    },
+    "scalability_mechanics": {
+      "write_path": "CQRS (Command Query Responsibility Segregation) pattern isolating transactional writes from intensive analytical reads",
+      "read_replicas": "Auto-scaling read-only PostgreSQL replicas configured with streaming replication",
+      "state_management": "Stateless app container architecture allowing dynamic horizontal pod auto-scaling (HPA) based on CPU/Memory utilization thresholds"
+    }
+  },
+  "access_control_and_security": {
+    "identity_provider": "OAuth2 / OpenID Connect (OIDC) via Laravel Passport with Multi-Factor Authentication (MFA) enforcement",
+    "authorization_model": "Hybrid RBAC (Role-Based Access Control) + ABAC (Attribute-Based Access Control) using Spatie Laravel-Permission with custom policy rules",
+    "security_layers": [
+      "Zero-Trust Network Access (ZTNA) policies on internal endpoints",
+      "Row-Level Security (RLS) policies within shared database structures as fail-safe redundancy",
+      "Strict Content Security Policy (CSP) headers configuration",
+      "Automated hourly database snapshot backups with Point-In-Time Recovery (PITR)"
+    ],
+    "roles": {
+      "system_super_admin": {
+        "scope": "Global Infrastructure",
+        "capabilities": [
+          "Provision/Deprovision Tenant databases and coordinate multi-tenant migrations",
+          "Monitor aggregate metrics, CPU workloads, global database performance, and storage utilization",
+          "Configure global subscription tiers, billing thresholds, and infrastructure configuration parameters"
+        ]
+      },
+      "tenant_owner_principal": {
+        "scope": "Single Tenant (Isolated)",
+        "capabilities": [
+          "Full administrative control of the specific school subdomain ecosystem",
+          "Manage organizational charts, deploy local RBAC permissions to staff, and configure localized academic models",
+          "Oversee tuition fee models, ledger profiles, system configurations, and school-wide communications"
+        ]
+      },
+      "educational_staff": {
+        "scope": "Assigned Classes/Subjects",
+        "capabilities": [
+          "Manipulate grades, compile examinations, log student daily attendance profiles",
+          "Initiate immediate real-time messaging channels with parents and request administrative support",
+          "Import/export academic curriculum syllabi, digital materials, and assignment templates"
+        ]
+      },
+      "student_and_guardian": {
+        "scope": "Personal and Direct Dependents Only",
+        "capabilities": [
+          "Read-only access to academic history, attendance metrics, and schedules",
+          "Interactive portal for payment processing of tuition, field-trips, and material acquisitions",
+          "Downloadable system assets with unique cryptographic verification codes (PDF signatures)"
+        ]
+      }
+    }
+  },
+  "core_engines_and_features": {
+    "gradebook_analytical_engine": {
+      "description": "High-concurrency mathematical engine for real-time grade computations.",
+      "technical_specification": "Built using Laravel Jobs with high performance mathematical libraries. Uses event-sourcing for audit logs on grade changes, securing historical grade state.",
+      "features": [
+        "Dynamic formula parser supporting complex customized weight systems, grade-curving, and multi-term GPA aggregations",
+        "Automated background processing of PDF report card generation utilizing Headless Chrome instances (Brim/Puppeteer cluster)",
+        "Digital PDF Signature integration (X.509 certificates) to verify authentic school credentials on export"
+      ]
+    },
+    "attendance_monitoring_system": {
+      "description": "Enterprise-grade real-time attendance matrix integrated with physical IoT telemetry.",
+      "technical_specification": "Utilizes a highly scaleable MQTT Broker integration. Incoming hardware pings are buffered in Redis Streams before processing in batches to mitigate database locks.",
+      "features": [
+        "IoT RFID/NFC hardware integration utilizing bidirectional Webhooks or MQTT endpoints for immediate logging",
+        "Dynamic geo-fenced mobile attendance check-in module utilizing cryptographic GPS telemetry validation",
+        "Outbound Notification pipeline generating instant SMS warnings via Twilio/Infobip with failure fallback to push notifications"
+      ]
+    },
+    "billing_and_ledger_ledger": {
+      "description": "Double-entry accounting system adhering to GAAP standards.",
+      "technical_specification": "Immutably locked database ledger schema. Ledger records utilize optimistic locking to prevent race-conditions during parallel payment requests.",
+      "features": [
+        "Automated dynamic installment generation with built-in compound interest and late fee calculation models",
+        "Direct API integration with multi-gateway processors (Stripe, PayPal, CMI Morocco) for secure instant webhook settlement",
+        "Automated tax-reporting generation, bank reconciliation statements, and secure exportable financial ledgers"
+      ]
+    },
+    "timetable_generator_ai": {
+      "description": "Intelligent automated scheduling matrix utilizing Constraint Satisfaction Algorithms.",
+      "technical_specification": "A decoupled, specialized microservice written in Go utilizing a Genetic Optimization Algorithm, communicating with the main application via high-performance gRPC protocols.",
+      "features": [
+        "Multi-variable resource optimization: Class rooms capacity, teacher availability, curriculum requirements, and student tracking limits",
+        "Conflict prevention engine utilizing hard and soft constraint validation rules to design conflict-free calendars",
+        "Interactive real-time timetable adjustments using HTML5 Drag-and-Drop syncing with WebSockets"
+      ]
+    },
+    "moroccan_massar_connector": {
+      "description": "Bi-directional state synchronization engine for Moroccan school systems integration.",
+      "technical_specification": "Secure API client leveraging OAuth2, complete with a Circuit Breaker design pattern (Resilience4j style implementation) to protect system operations during Massar system outages.",
+      "features": [
+        "Asynchronous queued bi-directional syncing of grades, student registration cards, and teacher profiles",
+        "Conflict reconciliation dashboard featuring visual state-comparison tools for resolving data disparities",
+        "Rate-limiting protection buffers with queue retries and exponential backoff configuration to prevent API threshold penalties"
+      ]
+    }
+  }
+}
