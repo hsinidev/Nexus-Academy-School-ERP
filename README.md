@@ -1,15 +1,15 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Nexus%20Academy%20School%20Erp&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Nexus Academy School Erp Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Nexus%20Academy%20School&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Nexus Academy School ERP Header Banner" />
 
-  <h1>🚀 Nexus Academy School Erp</h1>
-  <p><em>Modern, High-Performance Laravel 12 Solution & Developer Suite</em></p>
+  <h1>🚀 Nexus Academy School ERP</h1>
+  <p><strong>Campus Operations, Student Biometrics, Academic Grading & Tuition Billing ERP</strong></p>
 
   <p align="center">
     <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
-    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
-    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-Blade-f59e0b?style=for-the-badge" alt="Language: Blade" /></a>
-    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-Laravel%2012-6366f1?style=for-the-badge" alt="Framework: Laravel 12" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-PHP-FF2D20?style=for-the-badge" alt="Language: PHP" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-Laravel%2012%20/%20MySQL%20/%20Tailwind-6366f1?style=for-the-badge" alt="Framework: Laravel 12 / MySQL / Tailwind" /></a>
     <a href="https://github.com/hsinidev/Nexus-Academy-School-ERP"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
   </p>
 
@@ -19,21 +19,21 @@
 
 ## 🌟 Executive Overview
 
-**Nexus Academy School Erp** is a production-grade **Blade** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
+**Nexus Academy School ERP** is a comprehensive educational management system engineered for K-12 schools, academies, and universities to handle student enrollment, biometric attendance, weighted gradebooks, and automated fee schedules.
 
 ## ⚡ Key Highlights & Capabilities
 
-- **Scalable Architecture**: Modular, decoupled components adhering to clean code principles.
-- **Optimized Runtime**: Ultra-fast execution with minimal memory and CPU overhead.
-- **Developer Tooling**: Standardized linting, formatting, and rapid local iteration setup.
-- **Production Ready**: Built-in error resilience, validation, and structured logging.
+- **Complete Academic Management**: Dynamic timetable generator, exam grading scales, and report card publishing.
+- **Biometric & RFID Attendance**: Real-time student and staff check-in with automated SMS/email alerts.
+- **Tuition Billing & Finance**: Multi-installment payment gateways, receipt generators, and scholarship tracking.
+- **Multi-Role Portals**: Tailored interfaces for Administrators, Teachers, Students, and Parents.
 
 ---
 
 ## 🏗️ Architecture & Technology Stack
 
-- **Primary Language**: `Blade`
-- **Framework / Runtime**: `Laravel 12`
+- **Primary Language**: `PHP`
+- **Framework / Runtime**: `Laravel 12 / MySQL / Tailwind`
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
@@ -47,7 +47,7 @@ cd Nexus-Academy-School-ERP
 
 ### 2. Install Dependencies
 ```bash
-composer install
+composer install && npm install
 ```
 
 ### 3. Launch the Application
