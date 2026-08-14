@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Nexus Academy School Erp
-### *Modern, High-Performance Laravel 12 Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-Blade-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-Laravel%2012-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Nexus%20Academy%20School%20Erp&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Nexus Academy School Erp Header Banner" />
+
+  <h1>🚀 Nexus Academy School Erp</h1>
+  <p><em>Modern, High-Performance Laravel 12 Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-Blade-f59e0b?style=for-the-badge" alt="Language: Blade" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-Laravel%2012-6366f1?style=for-the-badge" alt="Framework: Laravel 12" /></a>
+    <a href="https://github.com/hsinidev/Nexus-Academy-School-ERP"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Nexus Academy School Erp** is a production-grade **Blade** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -25,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `Blade`
@@ -32,60 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Nexus Academy — Enterprise Multi-Tenant School ERP
-
-
-> **Live URL**: [https://sms.hsini.dev](https://sms.hsini.dev)
-> **Repository**: [https://github.com/hsinidev/Nexus-Academy-School-ERP](https://github.com/hsinidev/Nexus-Academy-School-ERP)
-
----
-
-## Description
-
-Nexus Academy is a comprehensive enterprise-grade Multi-Tenant Educational ERP platform designed for schools and academies in Morocco and beyond. It features GDPR/FERPA/CNDP compliance, database-per-tenant isolation, an AI-powered timetable generator, IoT RFID attendance, double-entry billing, and Massar integration.
-
----
-
-## Key Features
-
-- Database-per-tenant isolation with automated K8s Job provisioning (DB creation, migrations, SSL cert generation)
-- IoT RFID/NFC hardware integration with MQTT Broker for real-time attendance tracking
-- AI-powered timetable generator using Genetic Optimization Algorithm (Go microservice via gRPC)
-- Double-entry GAAP-compliant billing ledger with Stripe, PayPal & CMI Morocco payment gateway integration
-- Bi-directional Massar (Moroccan Ministry of Education) synchronization engine with circuit breaker pattern
-- Real-time grade computation engine with PDF report card generation via headless Chrome cluster
-- ELK Stack logging with OpenTelemetry APM distributed tracing
-
----
-
-## Tech Stack
-
-- **Laravel 12 (PHP 8.4)**
-- **PostgreSQL 17 + Citus**
-- **Redis Enterprise**
-- **Meilisearch**
-- **Apache Kafka**
-- **TailwindCSS v4**
-- **Alpine.js**
-- **Livewire v3**
-- **Kubernetes (EKS/GKE)**
-- **Prometheus + Grafana**
-
----
-
-
-| Field | Info |
-|---|---|
-| **Name** | Hsini Mohamed |
-| **Website** | [https://hsini.dev](https://hsini.dev) |
-| **Email** | [contact@hsini.dev](mailto:contact@hsini.dev) |
-| **GitHub** | [https://github.com/hsinidev](https://github.com/hsinidev) |
-
----
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
